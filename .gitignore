@@ -1,0 +1,5 @@
+bin/
+out/
+*.class
+datos/*.csv
+.vscode/launch.json
