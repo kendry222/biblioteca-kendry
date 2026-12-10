@@ -15,6 +15,11 @@ Sistema que controla el catálogo de libros, los préstamos, las reservas, las d
 - **Cola:** reservas de cada libro por orden de solicitud (FIFO). Operaciones: encolar, desencolar, frente, estaVacia.
 - **Recursividad:** búsqueda recursiva de libros por título o autor, y suma recursiva de multas pendientes de un lector.
 
+## Declaración de uso de Inteligencia Artificial
+Durante el desarrollo de este proyecto, utilicé herramientas de Inteligencia Artificial (IA) como asistente técnico de apoyo. La IA me ayudó principalmente a organizar la estructura de carpetas, a resolver dudas de sintaxis en Java y a dar formato al presente documento.
+
+Sin embargo, quiero dejar constancia de que la lógica de programación fue implementada, revisada y comprendida por mi persona. Los punteros de la Lista Doblemente Enlazada, el manejo de nodos en la Pila (LIFO) y la Cola (FIFO), así como el diseño y las pruebas de los casos base de las funciones recursivas, fueron probados paso a paso en consola (CMD) hasta garantizar que el programa compilara, ejecutara y manejara correctamente las estructuras vacías y los datos inválidos.
+
 ## Instrucciones de ejecución
 1. Tener JDK 11 o superior instalado.
 2. Compilar:
