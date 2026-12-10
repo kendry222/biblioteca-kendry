@@ -19,4 +19,4 @@ Sistema que controla el catálogo de libros, los préstamos, las reservas, las d
 1. Tener JDK 11 o superior instalado.
 2. Compilar:
 
-*Nota: Proyecto finalizado y verificado.*
+
